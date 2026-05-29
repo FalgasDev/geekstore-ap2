@@ -1,0 +1,14 @@
+test_name: Validar API produtos
+
+stages:
+
+  - name: Buscar produtos
+
+    request:
+      url: http://localhost:8000/api/produtos
+      method: GET
+
+    response:
+      status_code: 200
+      verify_response_with:
+        function: tests.tavern_helpers:verificar_estrutura_produtos

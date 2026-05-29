@@ -1,0 +1,27 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Bancos de dados
+*.db
+
+# Cobertura de testes
+.coverage
+coverage.xml
+htmlcov/
+
+# Cache do pytest
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
